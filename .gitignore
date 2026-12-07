@@ -1,0 +1,8 @@
+# Swift builds, app bundles, previews, and mutant copies.
+/.build/
+/recordings/
+/test-data/
+/.env
+/.env.*
+__pycache__/
+.DS_Store
